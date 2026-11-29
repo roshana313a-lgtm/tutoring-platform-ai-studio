@@ -1,11 +1,18 @@
-<div align="center">
+# Online Tutoring Platform
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An online tutoring platform for an educational institute, supporting students, instructors, and admins.
 
-  <h1>Built with AI Studio</h2>
+## Creating the first admin
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Public registration only creates students and instructors, so the initial admin account is seeded
+by a script. From the `backend` directory, with the schema already migrated:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+cd backend
+python -m alembic upgrade head
+python seed_admin.py
+```
 
-</div>
+The script creates `admin@institute.com` (password `Admin@1234`, role `admin`, full name
+`System Administrator`) and prints the result. It is idempotent: if an admin already exists it
+changes nothing, so it is safe to re-run. Change the password after the first login.

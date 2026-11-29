@@ -1,0 +1,45 @@
+{
+  "name": "tutoring-platform",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server.ts",
+    "build": "vue-tsc -p frontend/tsconfig.json --noEmit && vite build frontend",
+    "start": "NODE_ENV=production tsx server.ts",
+    "lint": "vue-tsc -p frontend/tsconfig.json --noEmit && tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --root frontend --config vite.config.ts"
+  },
+  "dependencies": {
+    "@vee-validate/zod": "^4.13.2",
+    "axios": "^1.7.7",
+    "bcryptjs": "^2.4.3",
+    "chart.js": "^4.6.2",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-vue-next": "^1.0.0",
+    "multer": "^1.4.5-lts.1",
+    "pinia": "^2.2.0",
+    "tsx": "^4.19.2",
+    "vee-validate": "^4.13.2",
+    "vue": "^3.5.0",
+    "vue-chartjs": "^5.3.7",
+    "vue-i18n": "^11.4.24",
+    "vue-router": "^4.4.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.10.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/test-utils": "^2.4.0",
+    "happy-dom": "^21.0.4",
+    "typescript": "~5.5.4",
+    "vite": "^5.4.0",
+    "vitest": "^2.1.0",
+    "vue-tsc": "^2.1.0"
+  }
+}
